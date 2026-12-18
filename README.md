@@ -7,8 +7,8 @@
 Репозитории проекта:
 
 - бэкенд: этот репозиторий;
-- фронтенд: [principality-frontend](https://github.com/dehwyy/principality-frontend) (React, лабораторная 5);
-- мобильное приложение и асинхронный сервис: появятся с домашним заданием.
+- фронтенд: [principality-frontend](https://github.com/dehwyy/principality-frontend) (React, Redux Toolkit, PWA);
+- демо фронтенда на GitHub Pages: https://dehwyy.github.io/principality-frontend/
 
 ## Стек
 
